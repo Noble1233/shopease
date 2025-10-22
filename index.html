@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ShopEase — Shopping for Everything</title>
+  <link rel="icon" href="https://via.placeholder.com/32x32.png?text=SE">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top container">
+      <div class="brand">
+        <button id="hamburger" class="hamburger" aria-label="Open menu">☰</button>
+        <img src="Logo.png" alt="ShopEase logo" class="logo">
+      </div>
+
+      <form class="search" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search for products, brands and more">
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="actions">
+        <button id="loginBtn" class="btn-outline">Login / Sign up</button>
+        <a href="#" class="cart" id="cartBtn" aria-label="Cart">🛒 <span id="cartCount">0</span></a>
+      </div>
+    </div>
+
+    <nav id="mainNav" class="main-nav">
+      <ul class="container nav-list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#electronics">Electronics</a></li>
+        <li><a href="#fashion">Fashion</a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#groceries">Groceries</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>ShopEase — Everything you need, delivered fast</h1>
+        <p>Daily deals on top brands. Free delivery over ₦50,000. Secure payments & easy returns.</p>
+        <div class="hero-cta">
+          <a href="#products" class="btn">Shop Now</a>
+          <a href="#deals" class="btn-outline">See Deals</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="shopping.jpeg" alt="shopping hero">
+      </div>
+    </section>
+
+    <!-- categories strip -->
+    <section class="categories container">
+      <div class="cat">Electronics</div>
+      <div class="cat">Phones</div>
+      <div class="cat">Fashion</div>
+      <div class="cat">Beauty</div>
+      <div class="cat">Home & Living</div>
+      <div class="cat">Groceries</div>
+    </section>
+
+    <!-- featured products -->
+    <section id="products" class="product-grid container">
+      <h2>Featured Products</h2>
+      <div class="grid">
+        <!-- Product card (repeat) -->
+        <article class="card">
+          <img src="Product 1.jpeg" alt="Product 1">
+          <div class="card-body">
+            <h3>Smartphone ABC</h3>
+            <p class="price">₦145,000</p>
+            <p class="rating">★★★★☆ (230)</p>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Smartphone ABC" data-price="145000">Add to cart</button>
+              <a class="btn-outline" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="Product 2.jpeg" alt="Product 2">
+          <div class="card-body">
+            <h3>Laptop Pro 13&quot;</h3>
+            <p class="price">₦350,000</p>
+            <p class="rating">★★★★★ (98)</p>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Laptop Pro 13" data-price="350000">Add to cart</button>
+              <a class="btn-outline" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="Product 3.jpeg" alt="Product 3">
+          <div class="card-body">
+            <h3>Comfort Running Shoes</h3>
+            <p class="price">₦28,500</p>
+            <p class="rating">★★★★☆ (510)</p>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Comfort Running Shoes" data-price="28500">Add to cart</button>
+              <a class="btn-outline" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="Product 4.jpeg" alt="Product 4">
+          <div class="card-body">
+            <h3>Classic Watch</h3>
+            <p class="price">₦52,000</p>
+            <p class="rating">★★★☆☆ (65)</p>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Classic Watch" data-price="52000">Add to cart</button>
+              <a class="btn-outline" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="Product 5.jpeg" alt="Product 5">
+          <div class="card-body">
+            <h3>Wireless Headphones</h3>
+            <p class="price">₦39,900</p>
+            <p class="rating">★★★★☆ (420)</p>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Wireless Headphones" data-price="39900">Add to cart</button>
+              <a class="btn-outline" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="Product 6.jpeg" alt="Product 6">
+          <div class="card-body">
+            <h3>Leather Bag</h3>
+            <p class="price">₦18,200</p>
+            <p class="rating">★★★★☆ (88)</p>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Leather Bag" data-price="18200">Add to cart</button>
+              <a class="btn-outline" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- newsletter / footer CTA -->
+    <section class="newsletter container">
+      <div>
+        <h3>Get exclusive deals</h3>
+        <p>Subscribe for special offers and the latest products.</p>
+      </div>
+      <form id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      
+      <div>
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Shipping</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">📘 📸 🐦</div>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> ShopEase. All rights reserved.</div>
+  </footer>
+
+  <!-- Login / Signup Modal -->
+  <div id="authModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeModal">✕</button>
+      <div class="auth-tabs">
+        <button class="tab active" data-target="login">Login</button>
+        <button class="tab" data-target="signup">Sign up</button>
+      </div>
+
+      <form id="login" class="auth-form active">
+        <label>Email or phone<input type="text" name="identifier" required></label>
+        <label>Password<input type="password" name="password" required></label>
+        <button type="submit" class="btn">Login</button>
+      </form>
+
+      <form id="signup" class="auth-form">
+        <label>Full name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Password<input type="password" name="password" required></label>
+        <button type="submit" class="btn">Create account</button>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
